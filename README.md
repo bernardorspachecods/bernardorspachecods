@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Bernardo Pacheco</h1>
-  <p>Data science student building tools for working with AI agents, and apps that real organizations use.</p>
+  <p>Data science student. I build tools for AI coding agents, and software that real organizations use.</p>
 </div>
 
 ### About
