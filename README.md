@@ -30,4 +30,6 @@
 
 ### Stack
 
-Python · TypeScript · Swift · SQL · Next.js · Supabase / PostgreSQL · Jupyter · pandas
+**Languages:** Python · TypeScript · JavaScript · Swift · Dart · SQL · Shell · LaTeX · HTML/CSS
+
+**Frameworks & tools:** Next.js · React · NestJS · Flutter · Electron · Supabase / PostgreSQL · Prisma · Jupyter · pandas
